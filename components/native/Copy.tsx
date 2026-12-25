@@ -1,0 +1,3 @@
+import type {PageSection} from '@/lib/content'
+export function rich(text:string){return text.split(/(\[[^\]]+\]\([^)]+\))/g).map((v,i)=>{const m=v.match(/^\[(.+)\]\((.+)\)$/);return m?<a key={i} href={m[2]}>{m[1]}</a>:v})}
+export function Copy({s}:{s:PageSection}){const t=s.table;return <section id={s.id}><h2>{s.title}</h2><p>{rich(s.body)}</p>{s.items&&<ul>{s.items.map(i=><li key={i.title}><h3>{i.title}</h3><p>{rich(i.body)}</p></li>)}</ul>}{t&&<div className="ss-scroll"><table><caption>{t.caption}</caption><thead><tr>{t.columns.map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{t.rows.map(r=><tr key={r.cells[0]}>{r.cells.map((x,i)=><td key={i}>{x}</td>)}</tr>)}</tbody></table></div>}</section>}

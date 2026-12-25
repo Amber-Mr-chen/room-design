@@ -17,6 +17,9 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+  applying:"Applying finishes…",exporting:"Preparing PNG…",forest:"Sage and walnut",illustration:"Illustrated living room sample with a sofa and window light",
+  reply:'Reply email',message:'Message',send:'Send message',pending:'Sending…',sent:'Message received.',failed:'Could not send. Check your email address and try again.',closed:'Free previews are available. Room Compare subscriptions are not open.',
+  choose:'Choose a photo',sample:'Try a sample',hint:'Drop a JPEG or PNG here',invalid:'Choose a JPEG or PNG',swap:'Replace this room and discard its edits?',fail:'Could not apply this change. Try again.',load:'Editor could not load. Check your connection and retry.',busy:'Finding surfaces…',apply:'Preview finishes',none:'Tap a wall or floor',wall:'Wall',floor:'Floor',paint:'Warm white',sage:'Sage green',oak:'Light oak',nut:'Dark walnut',add:'Brush',erase:'Erase',auto:'Tap to select',undo:'Undo',reset:'Reset selection',show:'Show selection',hide:'Hide selection',persp:'Floor corners',before:'Before',after:'After',original:'Original',preview:'Preview',download:'Save PNG',share:'Share',saved:'PNG ready',replace:'Change photo',zoom:'Zoom',options:'Refine selection',room:'Living room',bed:'Bedroom',kitchen:'Kitchen',type:'Room',style:'Style',natural:'Natural',dark:'Classic',fresh:'Botanical',image:'Room photo',corner:'Floor corner',size:'Brush size',check:'Check the suggested areas. Tap to extend the active surface.',saveError:'Could not export. Try Save PNG again.',menu:'Menu',skip:'Skip to content',
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;

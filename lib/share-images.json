@@ -1,1 +1,8 @@
-{}
+{
+  "/images/chair-gap.png": {
+    "src": "/images/derived/share/chair-gap.4a800015.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "4a800015da4b138b1f69a1ce27401ef17f358aa6a43d6ee7f2d4d355f2687637"
+  }
+}

@@ -201,8 +201,8 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
-    if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    if (canonical) return Response.redirect(canonical, 301);
+    const response = (await routes(request,env)) || await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -247,3 +247,42 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs'
+import {handleShipsiteRelay} from './lib/shipsite-relay.mjs'
+const id=prefix=>prefix+crypto.randomUUID().replaceAll('-','').slice(0,16)
+async function routes(request,env){
+ const url=new URL(request.url),p=url.pathname,db=env.DB
+ const kit=await handleShipsiteAuth(request,env)||await handleShipsiteRelay(request,env)
+ if(kit)return kit
+ const json=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}})
+ if(p==='/api/auth/config')return json({sign_in_ready:false,unified_broker:true})
+ if(p==='/api/auth/me')return json({signedIn:false})
+ if(p==='/api/auth/logout')return json({ok:true})
+ if(p==='/api/pay/status')return json({keysBound:false,ready:false,mode:'setup',project:env.SHIPSITE_PROJECT_ID,products:[]})
+ if(p==='/api/pay/plan')return json({plan:'free',tier:'free',active:false,plans:{free:{export:1280,projects:0}},ready:false})
+ if(p==='/api/pay/webhook')return json({error:'sales_disabled'},403)
+ if(['/api/pay/checkout','/api/pay/portal','/api/pay/return'].includes(p))return Response.redirect(url.origin+'/pricing/',303)
+ if(!['/api/_site/contact','/api/_site/events'].includes(p))return null
+ if(request.method!=='POST')return json({ok:false},405)
+ if(request.headers.get('origin')&&request.headers.get('origin')!==url.origin)return json({ok:false},403)
+ if(Number(request.headers.get('content-length'))>24000)return json({ok:false},413)
+ const body=await request.json().catch(()=>null)
+ if(!body)return json({ok:false},400)
+ const now=new Date().toISOString(),path=String(body.path||'').split(/[?#]/)[0].slice(0,200)
+ if(p.endsWith('contact')){
+ const email=String(body.email||'').trim(),message=String(body.message||'').trim(),name=String(body.name||'').slice(0,120)
+ if(!/^\S+@\S+\.\S+$/.test(email)||email.length>254||!message||message.length>5000)return json({ok:false},400)
+ const t=Math.floor(Date.now()/600000),bucket=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t+':'+request.headers.get('cf-connecting-ip'))))).join('.')
+ await db.prepare('DELETE FROM contact_limit WHERE expires<=?').bind(t).run()
+ const {n}=await db.prepare('INSERT INTO contact_limit VALUES(?,1,?) ON CONFLICT(bucket) DO UPDATE SET n=n+1 RETURNING n').bind(bucket,t+1).first()
+ if(n>10)return json({ok:false},429)
+ await db.prepare('INSERT INTO shipsite_contact_messages VALUES(?,?,?,?)').bind(id('msg_'),path||'/contact/',JSON.stringify({name,email,message}),now).run()
+ }else{
+ if(!/^[a-z][a-z0-9_]{1,39}$/.test(body.name||'')||['purchase','refund','checkout_started','checkout_completed'].includes(body.name))return json({ok:false},400)
+ const props={}
+ for(const [key,value] of Object.entries(body.props||{}))if(/^(probe|retry|site_version_id|utm_source|utm_medium|utm_campaign|utm_content|capability|operation|tool|reason|format|where|moment|offer|variant|error|duration_ms|result|source)$/.test(key)&&['boolean','number','string'].includes(typeof value))props[key]=typeof value==='string'?value.split('?')[0].slice(0,100):value
+ if(request.headers.get('x-shipsite-probe')==='1'||request.headers.has('x-shipsite-qa-visit'))props.probe=1
+ await db.prepare('INSERT INTO shipsite_events VALUES(?,?,?,?,?,?)').bind(id('evt_'),body.name,path||'/',JSON.stringify(props),now,'').run()
+ }
+ return json({ok:true})
+}
