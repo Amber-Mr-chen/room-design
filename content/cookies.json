@@ -1,0 +1,47 @@
+{
+  "title": "Room Design Cookie Policy and Local Storage",
+  "description": "Understand sign-in cookies, where saved room selections live and what to keep before clearing Room Design data in your browser.",
+  "h1": "Room Design Cookie Policy",
+  "heroText": "A cookie is a small record a browser can send back to a site. A saved Room Design project holds editing details so you can pick up work on a room later.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "session",
+      "title": "Sign-in cookies",
+      "body": "Session cookies help a site recognize you between visits to different pages after sign-in. Blocking them can interrupt access to [Room Compare features](/pricing/) even if your subscription is active."
+    },
+    {
+      "id": "device",
+      "title": "Finding a project",
+      "body": "Reopen the [room photo tool](/) in the same browser profile on the device where you saved the selection. Signing in on another device does not move local project data there."
+    },
+    {
+      "id": "settings",
+      "title": "Clearing browser data",
+      "body": "Use your browser’s site settings to block cookies or remove stored data for Room Design. Save any comparison images you need first, since clearing all site data can erase local projects and sign you out."
+    },
+    {
+      "id": "records",
+      "title": "Account data",
+      "body": "Removing browser data doesn’t delete records held by the site owner. See the [privacy policy](/privacy/) for account deletion requests."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cookie Policy",
+        "item": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

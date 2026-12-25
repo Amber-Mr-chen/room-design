@@ -1,0 +1,56 @@
+{
+  "title": "Room Design Refund Request | What to Include",
+  "description": "Prepare a Room Compare refund request with the receipt details and a description of the billing or export issue. Keep private payment details out of your message.",
+  "h1": "Room Design Refund Request",
+  "heroText": "Use the [Room Design contact form](/contact/) to ask for a refund on a Room Compare charge. If you only want to stop the next payment, follow the [cancellation instructions](/refunds/) instead.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "receipt",
+      "title": "Identify the payment",
+      "body": "Copy the receipt reference, payment date and amount into your message. Give the account email used at checkout if it differs from your reply address."
+    },
+    {
+      "id": "details",
+      "title": "Describe the issue",
+      "body": "Include the details that distinguish this payment from other charges on your account.",
+      "items": [
+        {
+          "title": "Duplicate payment",
+          "body": "List both transaction references and say whether both payments have posted or one still appears as pending."
+        },
+        {
+          "title": "Charge after cancellation",
+          "body": "Give the date you canceled and quote the relevant line from your confirmation."
+        },
+        {
+          "title": "Missing comparison board",
+          "body": "Describe what happened during export, including any error text and whether you received a usable image. You can describe the failure without sending your room photo."
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "title": "Protect your details",
+      "body": "Leave out card numbers, security codes and passwords. The [privacy policy](/privacy/) explains how the owner handles support messages."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refund Request",
+        "item": "https://site.example/refund/"
+      }
+    ]
+  }
+}

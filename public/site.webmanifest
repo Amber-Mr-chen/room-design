@@ -1,0 +1,16 @@
+{
+  "name": "Room Design",
+  "short_name": "Room Design",
+  "description": "Try wall colors and floor finishes in your own room photo. Compare the original and save a free side-by-side image without signing in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#71d8bb",
+  "theme_color": "#71d8bb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "title": "Free AI Room Design From Your Photo: Try Paint and Flooring",
+  "description": "Try free AI room design with your own room photo. Preview wall colors and flooring beside your furniture and save a before and after image without signing in.",
+  "h1": "AI Room Design From Your Photo",
+  "heroText": "See how new paint or flooring looks next to the furniture you own. Try AI room design for free and save a labeled before and after image without signing in.",
+  "ctas": [
+    {
+      "label": "Choose a photo",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Try a sample",
+      "href": "/#sample",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "photo-tips",
+      "title": "Frame the whole surface",
+      "body": "Start with a JPEG or PNG room photo taken from the spot where you usually see the room. A view from the doorway often shows more of the floor than a shot from the couch.",
+      "items": [
+        {
+          "title": "Keep the corners visible",
+          "body": "Include the line where the wall meets the floor and the far ends of the baseboard. Those lines help you judge how a new finish looks as it recedes."
+        },
+        {
+          "title": "Soften harsh light",
+          "body": "If direct sun turns part of the wall solid white, draw a sheer curtain or wait for the sun to move. Aim for visible detail on both sides of the room."
+        },
+        {
+          "title": "Clear temporary clutter",
+          "body": "Move laundry baskets and loose boxes out of the frame. Leave the rug in place if you plan to keep it, so you can judge the exposed strip of flooring around it."
+        }
+      ]
+    },
+    {
+      "id": "edges",
+      "title": "Check the edges first",
+      "body": "Room Design finds connected areas of similar color around the spot you pick. The highlighted area shows exactly where the finish will go, so you can catch a missed patch before judging the shade.",
+      "steps": [
+        {
+          "title": "Start on an open patch",
+          "body": "Pick a spot near the center of the wall, away from trim. If a bookcase divides the wall into separate patches, add the strip on the other side as part of the same surface."
+        },
+        {
+          "title": "Follow the outline",
+          "body": "Look closely at the legs of a chair against the floor. Erase any highlight on the legs themselves and include the little triangles of floor between them. Check window openings the same way."
+        },
+        {
+          "title": "Read the shadows",
+          "body": "The preview uses the brightness of the original photo to shade the finish and lays flooring in perspective. A darker area under the table may be the table’s shadow. Compare its shape with the original before correcting it."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Which finish fits?",
+      "body": "Give each comparison a specific question. For instance, does the floor make the sofa look washed out, or is the wall behind it too close to the upholstery color?",
+      "steps": [
+        {
+          "title": "Living room: start light",
+          "body": "Imagine a beige sofa and a dark coffee table. Try warm white walls with pale oak flooring. Look at the bottom edge of the sofa cushion from across the room. If it blends into the floor, note where the two colors meet."
+        },
+        {
+          "title": "Change the floor alone",
+          "body": "Keep the warm white and try dark walnut. Look at the same cushion again, then at the coffee table. The darker floor might bring out the sofa while making the table legs almost disappear."
+        },
+        {
+          "title": "Test the wall separately",
+          "body": "Leave the walnut in place and try a gray-green wall. Check the narrow band above the sofa back. If you like the contrast there but miss the lighter floor, try the green with oak before ruling it out."
+        }
+      ]
+    },
+    {
+      "id": "other-rooms",
+      "title": "Kitchens and bedrooms",
+      "body": "In a smaller room, judge the finish against the most expensive thing you intend to keep.",
+      "items": [
+        {
+          "title": "Kitchen cabinets",
+          "body": "Compare the grain in the floor with the grain on the cabinet doors. Cover the upper half of the picture with your hand to see whether the wood tones compete near the kickboard."
+        },
+        {
+          "title": "Bedroom headboard",
+          "body": "Consider the wall on either side of the bed, not just the patch above the pillows. A tall upholstered headboard can leave very little painted area visible from the doorway."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-export",
+      "title": "Take your comparison along",
+      "body": "Each free download is a watermark-free PNG with the original and one finish, each view up to 1,280 pixels on its long edge. Save as many individual versions as you like.",
+      "items": [
+        {
+          "title": "Sending a picture",
+          "body": "Direct file sharing depends on your browser and device, as [Mozilla’s sharing guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API) explains. If your messaging app isn’t available, attach the saved image to a message instead."
+        },
+        {
+          "title": "Getting a useful reply",
+          "body": "Ask a specific question alongside the image, such as “Would you keep the white trim with this wall?” That gives a painter a clear detail to address."
+        },
+        {
+          "title": "Comparing a shortlist",
+          "body": "For a numbered board with several finishes at the same scale, see [Room Compare pricing](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Room photo questions",
+      "body": "For more on the method behind the previews, see [About Room Design](/about/)."
+    },
+    {
+      "id": "start",
+      "title": "Try your room",
+      "body": "[Choose a room photo](#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the editor upload my photo?",
+      "answer": "No. The editor runs in your browser without cloud rendering. You decide whether to share the finished image. See [how Room Design handles your data](/privacy/) for details about account information."
+    },
+    {
+      "question": "Will the paint match the picture?",
+      "answer": "Treat the preview as a way to narrow your choices. Camera settings and screen brightness can shift the apparent color. Check a physical sample beside your trim in daylight and again under the lamps you use at night before ordering."
+    },
+    {
+      "question": "Can I move a doorway or replace a sofa?",
+      "answer": "No. This tool changes surface finishes rather than redesigning the layout. If you’re thinking of moving a sofa, photograph it in the proposed position first."
+    },
+    {
+      "question": "Can I estimate how much flooring to buy?",
+      "answer": "No. The picture has no measured scale. Measure each section of the actual floor and ask your installer how much extra material to allow for cuts and the intended laying pattern."
+    },
+    {
+      "question": "Can I use a listing photo?",
+      "answer": "Use a photo you own or have permission to edit and share. Check the [terms of use](/terms/) before sending an edited listing image to anyone else."
+    },
+    {
+      "question": "What if my picture won’t open?",
+      "answer": "Try opening the file in your device’s photo viewer first. If the viewer shows a blank image too, get a fresh copy of the original. If only the editor fails, [report the photo issue](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Room Design",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Room Design",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Room Design",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the editor upload my photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The editor runs in your browser without cloud rendering. You decide whether to share the finished image. See how Room Design handles your data for details about account information."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the paint match the picture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Treat the preview as a way to narrow your choices. Camera settings and screen brightness can shift the apparent color. Check a physical sample beside your trim in daylight and again under the lamps you use at night before ordering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I move a doorway or replace a sofa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This tool changes surface finishes rather than redesigning the layout. If you’re thinking of moving a sofa, photograph it in the proposed position first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I estimate how much flooring to buy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The picture has no measured scale. Measure each section of the actual floor and ask your installer how much extra material to allow for cuts and the intended laying pattern."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a listing photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a photo you own or have permission to edit and share. Check the terms of use before sending an edited listing image to anyone else."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my picture won’t open?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Try opening the file in your device’s photo viewer first. If the viewer shows a blank image too, get a fresh copy of the original. If only the editor fails, report the photo issue."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

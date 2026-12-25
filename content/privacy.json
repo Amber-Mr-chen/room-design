@@ -1,0 +1,57 @@
+{
+  "title": "Room Design Privacy Policy",
+  "description": "How Room Design handles room photos, local projects, account information and support messages, and how to request access or deletion.",
+  "h1": "Room Design Privacy Policy",
+  "heroText": "Room Design processes your room photo in your browser. Before you start, crop out any part of your home you don’t want in the finished comparison.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "sharing",
+      "title": "What others can see",
+      "body": "When you share a comparison, the original view can reveal personal details even if the edited area looks clear. Check both views for family photos, addresses and reflections before sending the image."
+    },
+    {
+      "id": "projects",
+      "title": "Saved selections",
+      "body": "Local projects keep the surface boundaries you marked on your device so you can reuse them. Read [how browser storage works](/cookies/) before clearing site data."
+    },
+    {
+      "id": "billing",
+      "title": "Subscription records",
+      "body": "For a [Room Compare plan](/pricing/), the site uses your account identifier and payment status to check paid access and your usage against the plan allowance. A billing inquiry may also require a transaction reference to locate the charge."
+    },
+    {
+      "id": "requests",
+      "title": "Messages and privacy requests",
+      "body": "Room Design stores messages sent through the [contact form](/contact/) for the owner to handle. To request access, correction or deletion, identify the account or message involved and specify the action you want.",
+      "items": [
+        {
+          "title": "Identity checks",
+          "body": "The owner may ask you to verify that the record belongs to you before releasing or changing it."
+        },
+        {
+          "title": "Retention",
+          "body": "Some transaction records may need to be kept after a deletion request to meet legal obligations or resolve a payment dispute."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy Policy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

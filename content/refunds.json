@@ -1,0 +1,42 @@
+{
+  "title": "Room Design Refunds and Cancellation",
+  "description": "How to stop a Room Compare renewal, ask for a refund on an existing charge and report a paid feature that did not work.",
+  "h1": "Room Design Refunds and Cancellation",
+  "heroText": "Cancel Room Compare to stop future renewals. Cancellation alone does not refund a payment already made.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "renewal",
+      "title": "Before your renewal",
+      "body": "To request cancellation, [contact Room Design](/contact/) before your next billing date using the account associated with the subscription. Specify whether you chose [monthly or yearly billing](/pricing/) and keep the cancellation confirmation."
+    },
+    {
+      "id": "payment",
+      "title": "If you’ve been charged",
+      "body": "If you were billed twice, lost paid access or couldn’t export a paid board, [prepare a refund request](/refund/) for the affected transaction. If Room Design cannot deliver a paid feature as promised, it will refund the affected payment."
+    },
+    {
+      "id": "rights",
+      "title": "Your consumer rights",
+      "body": "Any refund rights you have under applicable consumer law remain in effect regardless of the [terms of service](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refunds and Cancellation",
+        "item": "https://site.example/refunds/"
+      }
+    ]
+  }
+}

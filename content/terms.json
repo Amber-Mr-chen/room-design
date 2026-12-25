@@ -1,0 +1,47 @@
+{
+  "title": "Room Design Terms of Service",
+  "description": "Terms for using photos, sharing finish previews, checking materials before installation and subscribing to Room Compare.",
+  "h1": "Room Design Terms of Service",
+  "heroText": "These terms apply when you use the [Room Design photo tool](/) or subscribe to Room Compare. By using the service, you agree to these terms.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "permission",
+      "title": "Photo permissions",
+      "body": "Use only photos you own or have permission to edit. If a client supplies a photo for a private consultation, get permission before publishing the comparison in a portfolio."
+    },
+    {
+      "id": "materials",
+      "title": "Before ordering materials",
+      "body": "A preview illustrates a finish, not an exact color match or a measurement. Check a physical sample in the room’s light and have your contractor confirm dimensions and material quantities before placing an order."
+    },
+    {
+      "id": "subscription",
+      "title": "Paid access",
+      "body": "At checkout you authorize recurring charges for the [billing period you choose](/pricing/) until you cancel. Use paid features within your plan limits and follow the [refunds and cancellation policy](/refunds/) for billing changes."
+    },
+    {
+      "id": "brands",
+      "title": "Brand references",
+      "body": "Room Design is independent and is not affiliated with or endorsed by any paint or flooring brands it mentions. Trademarks belong to their respective owners."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms of Service",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

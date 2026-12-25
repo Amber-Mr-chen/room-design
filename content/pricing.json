@@ -1,0 +1,206 @@
+{
+  "title": "AI Room Design Pricing: Free and Room Compare",
+  "description": "Compare AI room design pricing for individual previews and HD boards. Check monthly and yearly billing, project limits and refund terms.",
+  "h1": "AI Room Design Pricing",
+  "heroText": "Choosing paint for a weekend project or planning floors across several rooms? Find a plan that fits how often you’ll revisit your choices.",
+  "ctas": [
+    {
+      "label": "Try a finish free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Subscribe monthly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "compare"
+    },
+    {
+      "label": "Subscribe yearly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "compare-year"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose a plan",
+      "body": "Card payments through Waffo.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Try finishes and save individual watermark-free PNGs as often as you like without signing in."
+        },
+        {
+          "title": "Room Compare",
+          "body": "$12.99 today and monthly thereafter · Recommended. Show your contractor the choices side by side. Reopen your room without tracing it again."
+        },
+        {
+          "title": "Room Compare",
+          "body": "$8.25 a month · Save 36.49% · Billed $99 yearly starting today. Compare finishes room by room over a longer renovation."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plan limits",
+      "body": "Unused boards don’t carry over when your allowance resets each month.",
+      "table": {
+        "caption": "Finish previews and saved work",
+        "columns": [
+          "Feature",
+          "Free",
+          "Room Compare"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Finishes per export",
+              "1",
+              "2–4 per board"
+            ]
+          },
+          {
+            "cells": [
+              "Finishes per batch",
+              "No batches",
+              "2–4"
+            ]
+          },
+          {
+            "cells": [
+              "Maximum long edge per view",
+              "1,280 px",
+              "2,560 px"
+            ]
+          },
+          {
+            "cells": [
+              "HD PNG boards per month",
+              "0",
+              "20"
+            ]
+          },
+          {
+            "cells": [
+              "Projects saved on this device",
+              "0",
+              "5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Checkout shows any applicable tax before you pay."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does a board count toward my allowance?",
+      "answer": "A board counts once when all pages export successfully. A failed export doesn’t use a board."
+    },
+    {
+      "question": "How do I stop renewals?",
+      "answer": "Cancel anytime before the next billing date to stop automatic renewal. See [cancellation instructions](/refunds/)."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "[Contact Room Design support](/contact/) within 7 days of your first payment to request a full refund. If a paid feature isn’t delivered, we’ll provide it or refund you. A full refund ends paid access, but you keep your downloaded files."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Room Design",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Room Design",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Room Compare",
+            "price": "12.99",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "12.99",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Room Compare",
+            "price": 99,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 99,
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does a board count toward my allowance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A board counts once when all pages export successfully. A failed export doesn’t use a board."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I stop renewals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel anytime before the next billing date to stop automatic renewal. See cancellation instructions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contact Room Design support within 7 days of your first payment to request a full refund. If a paid feature isn’t delivered, we’ll provide it or refund you. A full refund ends paid access, but you keep your downloaded files."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

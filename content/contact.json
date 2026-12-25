@@ -1,0 +1,63 @@
+{
+  "title": "Contact Room Design Support",
+  "description": "Report a room preview problem, suggest a feature or ask Room Design about billing or personal data.",
+  "h1": "Contact Room Design Support",
+  "heroText": "Use this form to send a message to the owner of Room Design. Leave out private photos and card details.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "details",
+      "title": "What to include",
+      "body": "Choose the details that fit your question.",
+      "items": [
+        {
+          "title": "Unexpected result",
+          "body": "Describe the photo, surface and finish you tried, what you expected and what appeared instead. Include your device and browser."
+        },
+        {
+          "title": "Feature request",
+          "body": "Tell us which part of your decorating decision you couldn’t test."
+        },
+        {
+          "title": "Billing or refunds",
+          "body": "Include the purchase date and receipt reference from your Room Compare order."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Identify the account and the information you want to access, correct or remove."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Questions for your installer",
+      "body": "For material quantities or advice on whether a particular floor suits your subfloor, ask an installer who can inspect the room."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "name": "Contact Room Design Support"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Room Design",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "About Room Design | Paint and Flooring Previews",
+  "description": "See how Room Design previews paint and flooring in your own photo, what stays in place and how to reach the owner.",
+  "h1": "About Room Design",
+  "heroText": "Room Design helps homeowners and renters choose finishes that suit their design style. You can see how a warmer floor looks against your bedroom furniture before ordering samples.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From photo to preview",
+      "body": "The [room design tool](/) runs in your browser and detects the wall or floor you tap in a room photo. Refine the edges around windows or furniture, then save a labeled before and after image.",
+      "items": [
+        {
+          "title": "Light and depth",
+          "body": "The finish follows the surface perspective and shading inside your selection, so you can see how the same paint looks in a bright corner and a shadow."
+        },
+        {
+          "title": "Comparing alternatives",
+          "body": "[Room Compare](/pricing/) lets you reuse a locally saved selection to put several finishes on one comparison board."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What stays in place",
+      "body": "Room Design leaves your room layout alone. It won’t move a sofa to reveal the floor underneath or show how the space would look with a wall removed."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs Room Design",
+      "body": "Room Design is an independent site run by its owner. If a finish spills across a boundary you marked, [write to the owner](/contact/) and describe the edge that was hard to follow."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Room Design",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

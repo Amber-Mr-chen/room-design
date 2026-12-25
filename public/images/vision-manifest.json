@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T09:00:31.184Z",
+  "assets": {
+    "/images/chair-gap.png": {
+      "path": "/images/chair-gap.png",
+      "width": 1200,
+      "height": 880,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#72d6ba",
+        "#eec386",
+        "#af123b",
+        "#9d654a",
+        "#e5b77c"
+      ],
+      "contentDescription": "Flat illustration of a cropped red chair with angled dark legs over a tan plank floor and brown shadow, against a mint wall with a white baseboard.",
+      "subjectTags": [
+        "chair",
+        "legs",
+        "floor",
+        "shadow",
+        "baseboard",
+        "illustration"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 96,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-25T09:00:31.184Z",
+      "sourceEtag": "4552a759c38117d42d580125e9cb5a3a"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-25T09:00:31.184Z"
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "title": "AI Room Design From Your Photo | Room Design",
+  "description": "Try wall colors and floor finishes in your own room photo. Compare the original and save a free side-by-side image without signing in.",
+  "brandName": "Room Design",
+  "domain": "room-design.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Free AI Room Design From Your Photo: Try Paint and Flooring",
+    "description": "Try free AI room design with your own room photo. Preview wall colors and flooring beside your furniture and save a before and after image without signing in.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "AI Room Design",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "3754389344590f94929cf81c0bb9df5674015e11a5c7b331dac05f755218d3b7",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1d298146374f80049086aa81e3f0d702c5ada119ab4a213170ef900604a5c698",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "AI Room Design Pricing: Free and Room Compare",
+    "description": "Compare AI room design pricing for individual previews and HD boards. Check monthly and yearly billing, project limits and refund terms.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "05afa06da53c00825c6e396bd9e9b14689eb1026a1d5c22084ed1cb51334d143",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:72c8062c20c526f85fc68e5acbb3ab6bd63d1ac64eb9fa3944849a711d0cfff8",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Room Design | Paint and Flooring Previews",
+    "description": "See how Room Design previews paint and flooring in your own photo, what stays in place and how to reach the owner.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e2b683ff1bd2de2cf7b580204d143726f616be6aec44398829b93a82f44cabae",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:23ac602de40538ee54e8f23caf533825ccf315ac6b25412db748c72f3752ee69",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Room Design Support",
+    "description": "Report a room preview problem, suggest a feature or ask Room Design about billing or personal data.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "580ec646e11b4e32bd25155b870d998b68c015112ca1fb9a7b00404512f78586",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:bc100c9caae34ca73ade6b342095c50b22f398a584a4210955811466ac273df1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Room Design Privacy Policy",
+    "description": "How Room Design handles room photos, local projects, account information and support messages, and how to request access or deletion.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c0529244988aeceeafa5e024c511f769c936321d8e9c914dec686d812506e6f8",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:bc3114161f389beb84f2e994b7fefcd689eec9750f89132bdba7e074a5d11aea",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Room Design Terms of Service",
+    "description": "Terms for using photos, sharing finish previews, checking materials before installation and subscribing to Room Compare.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Service",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "99a4d2a65ad8b3e49b479b001722e96d4faa8a057516a2b98be76292bb969fed",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1744f41107473ff10b0d211c180127c9ab2ac67dea243a03dd763bfeea6444f7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/refunds/",
+    "contentKey": "refunds",
+    "title": "Room Design Refunds and Cancellation",
+    "description": "How to stop a Room Compare renewal, ask for a refund on an existing charge and report a paid feature that did not work.",
+    "index": false,
+    "canonical": "/refunds/",
+    "navLabel": "Refunds and Cancellation",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refunds/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3b41be26a5ffe8c60831646d2c1b1dfed9891534e15222972ffc59ab316f1eec",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:804d90a4be025b35d66042d3525e0c56fa76bac5b4daaf6025691c907b91a06e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Room Design Cookie Policy and Local Storage",
+    "description": "Understand sign-in cookies, where saved room selections live and what to keep before clearing Room Design data in your browser.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Room Design Cookie Policy and Local Storage",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "891b3259a99686ff106fab1fa0fb7283108c2fc4cc9d35112826ebd2a2e190cd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0f84ccf4bb5bdf62e6fb9f52d37131a46d3ae89cf7da5cf21f55bd00c5bc81f0",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Room Design Refund Request | What to Include",
+    "description": "Prepare a Room Compare refund request with the receipt details and a description of the billing or export issue. Keep private payment details out of your message.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Room Design Refund Request | What to Include",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "4b4b46a9b516d7a4b082c75bf1ca5424f135f42c3ce3f275b4724bed19d51849",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c801b3ece2bbfce23e32c9a088945a88e20eaead0a492d26f48edeced79f7bb0",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  }
+],
+  "nav": [
+  {
+    "label": "AI Room Design",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#71d8bb",
+  "surface": "#ffffff",
+  "text": "#102f2a",
+  "accent": "#af123b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "navigationModel": "",
+  "radiusFamily": "",
+  "surfaceTreatment": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.28,
+  "headingWeight": 800,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#71d8bb",
+    "surface": "#ffffff",
+    "text": "#102f2a",
+    "accent": "#af123b",
+    "secondary": "#e3f7f0",
+    "gradient": {
+      "angle": 180,
+      "from": "#78c0ac",
+      "to": "#849d95"
+    },
+    "font": "'Karla', sans-serif",
+    "headingFont": "'Albert Sans', sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.05
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.85,
+      "distance": 0.7
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "How does oak look beside your sofa?",
+    "lede": "Preview new flooring or wall paint on your photo and save both views together."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "variant": "HeroTool 原位换面，导语紧随工具",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "单行紧凑题名"
+          },
+          {
+            "type": "tool",
+            "variant": "投放面原位转为同位踢脚线比图，手柄跨过原景不改构图，保存随图",
+            "capability": "room-finish"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "photo-tips"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "edges",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "edges",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "steps",
+            "source": "examples"
+          },
+          {
+            "type": "prose",
+            "source": "other-rooms"
+          },
+          {
+            "type": "prose",
+            "source": "limits-and-export"
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "Closing 唯一动作回 #tool",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "variant": "Plans 同组切换周期和结账",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "variant": "带本站实际同位示例与工具链接",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "owner"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "原生 form data-shipsite-contact 联系表单和回执"
+        },
+        {
+          "type": "prose",
+          "source": "details"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "sharing"
+        },
+        {
+          "type": "prose",
+          "source": "projects"
+        },
+        {
+          "type": "prose",
+          "source": "billing"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "permission"
+        },
+        {
+          "type": "prose",
+          "source": "materials"
+        },
+        {
+          "type": "prose",
+          "source": "subscription"
+        },
+        {
+          "type": "prose",
+          "source": "brands"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refunds/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "renewal"
+        },
+        {
+          "type": "prose",
+          "source": "payment"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "session"
+        },
+        {
+          "type": "prose",
+          "source": "device"
+        },
+        {
+          "type": "prose",
+          "source": "settings"
+        },
+        {
+          "type": "prose",
+          "source": "records"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "receipt"
+        },
+        {
+          "type": "prose",
+          "source": "details"
+        },
+        {
+          "type": "prose",
+          "source": "safe"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "HeroTool 原位换面，导语紧随工具",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "单行紧凑题名"
+            },
+            {
+              "type": "tool",
+              "variant": "投放面原位转为同位踢脚线比图，手柄跨过原景不改构图，保存随图",
+              "capability": "room-finish"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "photo-tips"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "edges",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "source": "edges",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "steps",
+              "source": "examples"
+            },
+            {
+              "type": "prose",
+              "source": "other-rooms"
+            },
+            {
+              "type": "prose",
+              "source": "limits-and-export"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "Closing 唯一动作回 #tool",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "room-finish",
+    "title": "AI Room Design",
+    "jtbd": "Detect and refine tapped wall or floor masks in a room photo, apply shaded finishes in perspective only inside them, save or share a labeled before/after image or reopen local masks to batch finishes into an HD comparison board.",
+    "inputs": [
+      {
+        "id": "rphoto",
+        "kind": "file",
+        "label": "Choose a photo",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "Phone JPEG from a doorway, 3 MB",
+          "content": "Living room with visible walls and floor"
+        }
+      }
+    ],
+    "output": {
+      "label": "Before and after",
+      "description": "本地后台线程按方向解码，长边至多1280不放大；首选客厅暖白墙浅橡木，点选按邻色连通和边缘跨块合并，自动建议需确认。支持加墙地、活动面切换、删除、增补擦除、缩放重置撤销、选区开关及四角透视；卧室厨房与风格联动，可改灰绿与深胡桃。墙地互斥，保留亮度，透视铺纹，内羽化，外部逐像素复制。显示 Before、After、材料与尺寸，保存分享带编号无水印双幅 PNG。核权后保存选区、通过 ropen 重新打"
+    },
+    "acceptance": [
+      {
+        "id": "wall",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Before"
+          },
+          {
+            "kind": "contains",
+            "value": "After"
+          },
+          {
+            "kind": "contains",
+            "value": "Warm white"
+          },
+          {
+            "kind": "contains",
+            "value": "80 × 60"
+          }
+        ],
+        "files": {
+          "rphoto": {
+            "name": "room.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAA8CAYAAADxJz2MAAABYUlEQVR4AezawQ2CQBCF4Q2tWAK1qD14tglb0VagJjxxmDAbZ3hLgvCbbMxM9sHyMUe69zBMrPUGXeEnCQAo8ZUCYGvAa9+Xlks83+7jTKD4igAEUBQQ40wggKKAGGcCARQFxPgZJ1Aks3EArUe6AjBNZgMAWo90BWCazAYAtB7pCsA0mQ0AaD3SFYBpMhsA0HqkKwDTZDYAoPVIVwCmyWzgTwDtofdUASi+jQXgZxzLZ2y3xPOF44/bvWy5agdZANY20vcFAPRdwl0Aw1T+RgB9l3AXwDCVvxFA3yXcBTBM5W8E0HcJdwEMU/kbAfRdwt2u5deo5lqNv3T9de3wE6/cWLs/E7gSdI51r9ulHGHND7TVf82ICRTFAQRQFBDjh5nAZz+VLVfN+TCAtQfcug+gKAwggKKAGGcCARQFxLiZQPFap4wDKL52AAEUBcQ4EwigKCDGmUAARQExzgSKgF8AAAD//+e8NhYAAAAGSURBVAMAFO7j6BHnnGkAAAAASUVORK5CYII="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Photos and masks stay on this device. You choose whether to share the finished image."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Detect and refine tapped wall or floor masks in a room photo, apply shaded finishes in perspective only inside them, save or share a labeled before/after image or reopen local masks to batch finishes into an HD comparison board."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"session","requiresConsent":true},
+  "demandSelectionHash": "7c2f88030484ade8652d8a707299709970083d8b321b7f23a7d340c27f7b44c1",
+  "assetPlan": [
+  {
+    "path": "/images/chair-gap.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Illustration of exposed flooring between angled chair legs below a white baseboard.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "edges",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/finishes-per-export.svg",
+    "subject": "Finishes per export",
+    "purpose": "",
+    "alt": "Finishes per export",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Finishes per export",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/finishes-per-batch.svg",
+    "subject": "Finishes per batch",
+    "purpose": "",
+    "alt": "Finishes per batch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Finishes per batch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/maximum-long-edge-per-view.svg",
+    "subject": "Maximum long edge per view",
+    "purpose": "",
+    "alt": "Maximum long edge per view",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Maximum long edge per view",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/hd-png-boards-per-month.svg",
+    "subject": "HD PNG boards per month",
+    "purpose": "",
+    "alt": "HD PNG boards per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "HD PNG boards per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/projects-saved-on-this-device.svg",
+    "subject": "Projects saved on this device",
+    "purpose": "",
+    "alt": "Projects saved on this device",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Projects saved on this device",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#71D8BB;--surface:#FFFFFF;--surface-alt:#E3F7F0;--text:#102F2A;--accent:#AF123B;--on-accent:#FFFFFF;--line:#42685F;--radius:20px;--font:'Karla',sans-serif;--heading-font:'Albert Sans',sans-serif}body,.ss-header{background:var(--background);color:var(--text);font-family:var(--font);line-height:1.55}h1,h2,h3,.ss-brand{font-family:var(--heading-font);font-weight:800;letter-spacing:-.035em;text-wrap:balance}p{text-wrap:pretty}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{background:var(--surface-alt);border:2px dashed var(--line);border-radius:12px;text-align:center}.ss-drop:hover{background:#CFF3E7;border-color:var(--text)}.ss-drop.drag-over{background:#ADF0D9;border:2px solid var(--text)}button,input,select,textarea,.ss-secondary,.ss-primary{box-sizing:border-box;border-radius:8px;accent-color:var(--accent);transition:background-color 140ms,color 140ms}button,.ss-secondary,input,select,textarea{color:var(--text);background:white;border:2px solid var(--line)}.ss-primary,.ss-drop [data-choose]{background:var(--accent);color:white;border:2px solid var(--accent)}:is(button,input,select,textarea,.ss-secondary):hover{border-color:var(--text);background:#C2ECDF}.ss-primary:hover,.ss-drop [data-choose]:hover{background:#8F0B30;color:white}button:not(.ss-primary):active,.ss-secondary:active{background:var(--text);color:white}.ss-primary:active,.ss-drop [data-choose]:active{background:#690925;color:white}button.ss-secondary[aria-pressed=true]{background:#20534A;color:white;border-color:#20534A}button.ss-secondary[aria-pressed=true]:hover{background:#103E36;color:white;border-color:#103E36}button.ss-secondary[aria-pressed=true]:active{background:#051D19;color:white;border-color:#051D19;transform:translateY(2px)}:focus-visible{outline:3px solid var(--text);outline-offset:4px}button:disabled,input:disabled,select:disabled,textarea:disabled,button.ss-secondary[aria-pressed=true]:disabled{background:#DAE5E1;color:#445651}.ss-primary[aria-disabled=true],.ss-primary:disabled{background:#F7CDDA;color:#78102D}a{color:inherit;text-underline-offset:.18em}a:hover{text-decoration-thickness:3px}table,output{font-variant-numeric:tabular-nums}progress{appearance:none;-webkit-appearance:none;background:#E3F7F0;border:2px solid #42685F;border-radius:8px;color:#AF123B}progress::-webkit-progress-bar{background:#E3F7F0}progress::-webkit-progress-value{background:#AF123B}progress::-moz-progress-bar{background:#AF123B}[data-state=result] [data-composite]{animation:finish-in 170ms ease-out}@keyframes finish-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "room-finish"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"],
+  "ogImage": "/images/chair-gap.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Room Design",
+    "links": [
+      {
+        "label": "AI Room Design",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  },
+  {
+    "title": "Billing",
+    "links": [
+      {
+        "label": "Refunds and Cancellation",
+        "href": "/refunds/"
+      },
+      {
+        "label": "Refund Request",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Room Design is independent of paint and flooring brands. Check physical samples before ordering."
+}

@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/chair-gap.png",
+    "/images/vision-manifest.json",
+    "/images/entities/finishes-per-export.svg",
+    "/images/entities/finishes-per-batch.svg",
+    "/images/entities/maximum-long-edge-per-view.svg",
+    "/images/entities/hd-png-boards-per-month.svg",
+    "/images/entities/projects-saved-on-this-device.svg"
+  ],
+  "missing": []
+}
