@@ -54,3 +54,4 @@
 .jump{position:absolute;top:12px;left:max(16px,(100% - 1200px)/2);padding:12px 16px;background:white;color:#093429;z-index:10}
 .jump:not(:focus){width:1px;height:1px;padding:0;overflow:hidden}
 .reading :is(p,li,summary){letter-spacing:normal}
+.room.ss-lines{column-gap:0}.room.ss-lines>*{grid-column:feature;justify-self:center;width:min(100%,1100px);min-width:0}
