@@ -8,20 +8,6 @@
       "label": "Try a finish free",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Subscribe monthly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "compare"
-    },
-    {
-      "label": "Subscribe yearly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "compare-year"
     }
   ],
   "sections": [
